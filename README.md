@@ -1,5 +1,7 @@
 # Parkour Game
 
+<img src="assets/Parkour Game.png" alt="Parkour Game logo" width="160">
+
 A short 3D parkour time trial built with Godot and GDScript. Cross gaps, ride moving platforms, and reach the finish gate as fast as you can. Ice makes it harder to stop or turn, while sand slows you down. Each completed run earns a gold coin. The game saves your coin total and best time locally between sessions.
 
 ## Play on Windows
