@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b32n0b8j2sjbv"
+path="res://.godot/imported/SELECTA - Let It Go.mp3-883d9a43e5baf1255ae840c138ffe350.mp3str"
+
+[deps]
+
+source_file="res://assets/music/SELECTA - Let It Go.mp3"
+dest_files=["res://.godot/imported/SELECTA - Let It Go.mp3-883d9a43e5baf1255ae840c138ffe350.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,643 @@
+[gd_scene format=3 uid="uid://ds4qxg6o6yyo0"]
+
+[ext_resource type="Script" uid="uid://icddhgcksjf8" path="res://main.gd" id="1_0xm2m"]
+[ext_resource type="Script" uid="uid://dgpld04aagumm" path="res://player.gd" id="1_ig7tw"]
+[ext_resource type="Material" uid="uid://b8gl6pc0jkpsn" path="res://materials/Rock064_1K-PNG/Rock064_1K-PNG.tres" id="2_4c57u"]
+[ext_resource type="Script" uid="uid://ct10ow3jlasqf" path="res://camera_3d.gd" id="2_7mycd"]
+[ext_resource type="Material" uid="uid://cb00tjkrjtxlo" path="res://materials/Ground054_1K-PNG/Ground054_1K-PNG.tres" id="3_efxa6"]
+[ext_resource type="Script" uid="uid://dvh347c30njgm" path="res://canvas_layer.gd" id="3_h2yge"]
+[ext_resource type="Material" uid="uid://e3vhj0pott3i" path="res://materials/Fabric084_1K-PNG/Fabric084_1K-PNG.tres" id="3_w48qg"]
+[ext_resource type="FontFile" uid="uid://d2ea6432d68lq" path="res://assets/ASHLAR-Regular.ttf" id="4_1bvp3"]
+[ext_resource type="Material" uid="uid://bu2tgblwrvc0g" path="res://materials/Bark014_1K-PNG/Bark014_1K-PNG.tres" id="4_dg77c"]
+[ext_resource type="Script" uid="uid://dibvhtn0pwpgy" path="res://label.gd" id="5_lquwl"]
+[ext_resource type="Material" uid="uid://petagv8hogtn" path="res://materials/Ice003_1K-PNG/Ice003_1K-PNG.tres" id="5_ycdy4"]
+[ext_resource type="Material" uid="uid://iddrcjn4y0vb" path="res://materials/DiamondPlate008C_1K-PNG/DiamondPlate008C_1K-PNG.tres" id="6_dg77c"]
+[ext_resource type="Material" uid="uid://ctofkha4hfw54" path="res://materials/Fabric083_1K-PNG/Fabric083_1K-PNG.tres" id="7_ycdy4"]
+[ext_resource type="PackedScene" uid="uid://bbx7vcu1137ms" path="res://inherited_scene.tscn" id="10_ycdy4"]
+[ext_resource type="Script" uid="uid://qrptrt5dx5fg" path="res://online_panel.gd" id="15_2cqfq"]
+[ext_resource type="VideoStream" uid="uid://c1mtci2p7mmy7" path="res://assets/jp.ogv" id="15_vivmo"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_5so0o"]
+size = Vector3(4, 1, 4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bordo"]
+size = Vector3(4, 1, 4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_2cqfq"]
+size = Vector3(6, 1, 10)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yaehf"]
+size = Vector3(6, 1, 10)
+
+[sub_resource type="BoxMesh" id="BoxMesh_7dm0k"]
+size = Vector3(3, 1, 2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ig7tw"]
+size = Vector3(3, 1, 2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_bordo"]
+size = Vector3(2.4, 1, 1.6)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mv5e1"]
+size = Vector3(2.4, 1, 1.6)
+
+[sub_resource type="Animation" id="Animation_ig7tw"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Ferry:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, -10.9)]
+}
+
+[sub_resource type="Animation" id="Animation_0xm2m"]
+resource_name = "cross_gap"
+length = 8.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Ferry:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.5, 4, 5.5, 8),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, -10.9), Vector3(0, 0, -10.9), Vector3(0, 0, -17.1), Vector3(0, 0, -17.1), Vector3(0, 0, -10.9)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_h2yge"]
+_data = {
+&"RESET": SubResource("Animation_ig7tw"),
+&"cross_gap": SubResource("Animation_0xm2m")
+}
+
+[sub_resource type="BoxMesh" id="BoxMesh_lquwl"]
+size = Vector3(5, 1, 6)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7mycd"]
+size = Vector3(5, 1, 6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_272bh"]
+size = Vector3(5, 0.5, 0.35)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5vw27"]
+size = Vector3(5, 0.5, 0.35)
+
+[sub_resource type="BoxMesh" id="BoxMesh_kek77"]
+size = Vector3(3.5, 1, 4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4c57u"]
+size = Vector3(3.5, 1, 4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_efxa6"]
+size = Vector3(3.5, 1, 2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dg77c"]
+size = Vector3(3.5, 1, 2)
+
+[sub_resource type="Animation" id="Animation_272bh"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../Ferry2:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, -36.9)]
+}
+
+[sub_resource type="Animation" id="Animation_ycdy4"]
+resource_name = "cross_gap_2"
+length = 10.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../Ferry2:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2, 5, 7, 10),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, -36.9), Vector3(0, 0, -36.9), Vector3(4, 0, -43), Vector3(4, 0, -43), Vector3(0, 0, -36.9)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_w48qg"]
+_data = {
+&"RESET": SubResource("Animation_272bh"),
+&"cross_gap_2": SubResource("Animation_ycdy4")
+}
+
+[sub_resource type="BoxMesh" id="BoxMesh_vivmo"]
+size = Vector3(5, 1, 6)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2cqfq"]
+size = Vector3(5, 1, 6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_yaehf"]
+size = Vector3(5, 0.6, 0.4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_074og"]
+size = Vector3(5, 0.6, 0.4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5so0o"]
+size = Vector3(3.2, 2, 0.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_mv5e1"]
+size = Vector3(0.2, 2, 0.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_1j06f"]
+size = Vector3(0.2, 2, 0.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_w48qg"]
+size = Vector3(3, 1.999, 0.1)
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_5so0o"]
+radius = 0.35
+height = 1.2
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_bordo"]
+radius = 0.35
+height = 1.2
+
+[sub_resource type="LabelSettings" id="LabelSettings_yd6h7"]
+font = ExtResource("4_1bvp3")
+font_size = 27
+outline_size = 3
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 7
+shadow_color = Color(0, 0, 0, 0.47058824)
+shadow_offset = Vector2(3, 3)
+
+[sub_resource type="LabelSettings" id="LabelSettings_k48r2"]
+font = ExtResource("4_1bvp3")
+outline_size = 3
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 7
+shadow_color = Color(0, 0, 0, 0.47058824)
+shadow_offset = Vector2(3, 3)
+
+[sub_resource type="LabelSettings" id="LabelSettings_lquwl"]
+font = ExtResource("4_1bvp3")
+font_size = 20
+outline_size = 3
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 7
+shadow_color = Color(0, 0, 0, 0.47058824)
+shadow_offset = Vector2(3, 3)
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_bordo"]
+viewport_path = NodePath("SubViewport")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5so0o"]
+resource_local_to_scene = true
+shading_mode = 0
+albedo_texture = SubResource("ViewportTexture_bordo")
+
+[sub_resource type="QuadMesh" id="QuadMesh_5so0o"]
+size = Vector2(1.65, 2.94)
+
+[node name="Main" type="Node3D" unique_id=304622189]
+script = ExtResource("1_0xm2m")
+
+[node name="Start" type="StaticBody3D" parent="." unique_id=995423722]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Start" unique_id=1331100061]
+material_override = ExtResource("2_4c57u")
+mesh = SubResource("BoxMesh_5so0o")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Start" unique_id=2111114803]
+shape = SubResource("BoxShape3D_bordo")
+
+[node name="land" type="StaticBody3D" parent="." unique_id=701035934 groups=["land"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -50, 25)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="land" unique_id=1915066160]
+material_override = ExtResource("3_w48qg")
+mesh = SubResource("BoxMesh_2cqfq")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="land" unique_id=223543373]
+shape = SubResource("BoxShape3D_yaehf")
+
+[node name="Step" type="StaticBody3D" parent="." unique_id=654565530]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Step" unique_id=833507758]
+material_override = ExtResource("2_4c57u")
+mesh = SubResource("BoxMesh_7dm0k")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Step" unique_id=833866781]
+shape = SubResource("BoxShape3D_ig7tw")
+
+[node name="Step2" type="StaticBody3D" parent="." unique_id=113732639]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -7)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Step2" unique_id=755241946]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
+material_override = ExtResource("2_4c57u")
+mesh = SubResource("BoxMesh_7dm0k")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Step2" unique_id=2087237080]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
+shape = SubResource("BoxShape3D_ig7tw")
+
+[node name="Step3" type="StaticBody3D" parent="." unique_id=1290048042]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -10)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Step3" unique_id=413636991]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+material_override = ExtResource("2_4c57u")
+mesh = SubResource("BoxMesh_7dm0k")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Step3" unique_id=1636588388]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+shape = SubResource("BoxShape3D_ig7tw")
+
+[node name="Dock" type="StaticBody3D" parent="." unique_id=234986040]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -8)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Dock" unique_id=895969510]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -8)
+material_override = ExtResource("2_4c57u")
+mesh = SubResource("BoxMesh_5so0o")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Dock" unique_id=2001438320]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -8)
+shape = SubResource("BoxShape3D_bordo")
+
+[node name="Ferry" type="AnimatableBody3D" parent="." unique_id=124415381]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -10.9)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Ferry" unique_id=974169858]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -8)
+material_override = ExtResource("2_4c57u")
+mesh = SubResource("BoxMesh_bordo")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Ferry" unique_id=1121457375]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -8)
+shape = SubResource("BoxShape3D_mv5e1")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=716370129]
+callback_mode_process = 0
+libraries/ = SubResource("AnimationLibrary_h2yge")
+autoplay = &"cross_gap"
+
+[node name="Landing" type="StaticBody3D" parent="." unique_id=1389107840]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -20)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Landing" unique_id=1029912877]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -8)
+material_override = ExtResource("2_4c57u")
+mesh = SubResource("BoxMesh_5so0o")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Landing" unique_id=817604420]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -8)
+shape = SubResource("BoxShape3D_bordo")
+
+[node name="Sand" type="StaticBody3D" parent="." unique_id=1633132291 groups=["sand"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -25)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Sand" unique_id=659881281]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -8)
+material_override = ExtResource("3_efxa6")
+mesh = SubResource("BoxMesh_lquwl")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Sand" unique_id=919632932]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -8)
+shape = SubResource("BoxShape3D_7mycd")
+
+[node name="SandObstacle" type="StaticBody3D" parent="." unique_id=1478521751]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, -25)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="SandObstacle" unique_id=1928456052]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -8)
+material_override = ExtResource("4_dg77c")
+mesh = SubResource("BoxMesh_272bh")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SandObstacle" unique_id=1482917644]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -8)
+shape = SubResource("BoxShape3D_5vw27")
+
+[node name="ice" type="StaticBody3D" parent="." unique_id=1165286443 groups=["ice"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -30)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="ice" unique_id=236674919]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -8)
+material_override = ExtResource("5_ycdy4")
+mesh = SubResource("BoxMesh_kek77")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ice" unique_id=1875564830]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -8)
+shape = SubResource("BoxShape3D_4c57u")
+
+[node name="Dock2" type="StaticBody3D" parent="." unique_id=1382162863]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -35)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Dock2" unique_id=1868660630]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -8)
+material_override = ExtResource("2_4c57u")
+mesh = SubResource("BoxMesh_efxa6")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Dock2" unique_id=498648904]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -8)
+shape = SubResource("BoxShape3D_dg77c")
+
+[node name="Ferry2" type="AnimatableBody3D" parent="." unique_id=1399221896]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -36.9)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Ferry2" unique_id=797216389]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -8)
+material_override = ExtResource("2_4c57u")
+mesh = SubResource("BoxMesh_bordo")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Ferry2" unique_id=917876486]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -8)
+shape = SubResource("BoxShape3D_mv5e1")
+
+[node name="AnimationPlayer2" type="AnimationPlayer" parent="." unique_id=742126815]
+root_node = NodePath("../AnimationPlayer")
+libraries/ = SubResource("AnimationLibrary_w48qg")
+autoplay = &"cross_gap_2"
+
+[node name="FinalPlatform" type="StaticBody3D" parent="." unique_id=1728103331]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -47)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="FinalPlatform" unique_id=113184800]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -8)
+material_override = ExtResource("2_4c57u")
+mesh = SubResource("BoxMesh_vivmo")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="FinalPlatform" unique_id=1806757362]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -8)
+shape = SubResource("BoxShape3D_2cqfq")
+
+[node name="FinalObstacle" type="StaticBody3D" parent="." unique_id=1748645816]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0.8, -46)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="FinalObstacle" unique_id=902533397]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -8)
+material_override = ExtResource("4_dg77c")
+mesh = SubResource("BoxMesh_yaehf")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="FinalObstacle" unique_id=895391837]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -8)
+shape = SubResource("BoxShape3D_074og")
+
+[node name="Finish" type="Area3D" parent="." unique_id=856003098]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 1.5, -48.5)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Finish" unique_id=386115772]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -8)
+shape = SubResource("BoxShape3D_5so0o")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Finish" unique_id=148744647]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5, 0, -8)
+material_override = ExtResource("6_dg77c")
+mesh = SubResource("BoxMesh_mv5e1")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Finish" unique_id=1259844706]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, -8)
+material_override = ExtResource("6_dg77c")
+mesh = SubResource("BoxMesh_1j06f")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="Finish" unique_id=1125206649]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.004199028, 0, -7.9987297)
+material_override = ExtResource("7_ycdy4")
+mesh = SubResource("BoxMesh_w48qg")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1159819918]
+transform = Transform3D(0.88607615, -0.3653775, 0.28525135, -0.00071927905, 0.61429185, 0.78907835, -0.4635393, -0.6993889, 0.544047, 19.331127, 6.335825, 2.3813524)
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1653059179 node_paths=PackedStringArray("target")]
+transform = Transform3D(0.9335804, -0.17374021, 0.3134357, 0, 0.87461966, 0.48480958, -0.35836798, -0.45260867, 0.81652784, -9.400002, 14, 14.999998)
+current = true
+fov = 90.0
+size = 10.0
+script = ExtResource("2_7mycd")
+target = NodePath("../Player")
+
+[node name="Player" type="CharacterBody3D" parent="." unique_id=1391759130]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, 0)
+script = ExtResource("1_ig7tw")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Player" unique_id=609520381]
+visible = false
+mesh = SubResource("CapsuleMesh_5so0o")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Player" unique_id=120147911]
+shape = SubResource("CapsuleShape3D_bordo")
+
+[node name="GroundProbe" type="RayCast3D" parent="Player" unique_id=27798232]
+
+[node name="Sketchfab_Scene" parent="Player" unique_id=1180073681 instance=ExtResource("10_ycdy4")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, -0.6, 0)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1798133591]
+process_mode = 3
+script = ExtResource("3_h2yge")
+
+[node name="FinishLabel" type="Label" parent="CanvasLayer" unique_id=1540534724]
+visible = false
+offset_right = 1152.0
+offset_bottom = 649.0
+label_settings = SubResource("LabelSettings_yd6h7")
+horizontal_alignment = 1
+vertical_alignment = 1
+uppercase = true
+
+[node name="RunStats" type="Label" parent="CanvasLayer" unique_id=2097644883]
+offset_right = 40.0
+offset_bottom = 23.0
+label_settings = SubResource("LabelSettings_k48r2")
+
+[node name="NowPlaying" type="Label" parent="CanvasLayer" unique_id=287133552]
+offset_left = 282.0
+offset_top = 548.0
+offset_right = 1142.0
+offset_bottom = 638.0
+label_settings = SubResource("LabelSettings_lquwl")
+horizontal_alignment = 2
+vertical_alignment = 2
+script = ExtResource("5_lquwl")
+
+[node name="MenuBackdrop" type="ColorRect" parent="CanvasLayer" unique_id=127282043]
+unique_name_in_owner = true
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0.03529412, 1)
+
+[node name="OnlinePanel" type="PanelContainer" parent="CanvasLayer" unique_id=207089115]
+process_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("15_2cqfq")
+general_channel_id = 8880
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/OnlinePanel" unique_id=1611362597]
+layout_mode = 2
+
+[node name="Status" type="Label" parent="CanvasLayer/OnlinePanel/VBoxContainer" unique_id=1642561027]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Create an account to play"
+horizontal_alignment = 1
+
+[node name="Username" type="LineEdit" parent="CanvasLayer/OnlinePanel/VBoxContainer" unique_id=16393073]
+unique_name_in_owner = true
+layout_mode = 2
+placeholder_text = "Username"
+alignment = 1
+
+[node name="Password" type="LineEdit" parent="CanvasLayer/OnlinePanel/VBoxContainer" unique_id=1633572538]
+unique_name_in_owner = true
+layout_mode = 2
+placeholder_text = "Password"
+alignment = 1
+secret = true
+
+[node name="LoginButton" type="Button" parent="CanvasLayer/OnlinePanel/VBoxContainer" unique_id=621707541]
+layout_mode = 2
+text = "Log in"
+
+[node name="RegisterButton" type="Button" parent="CanvasLayer/OnlinePanel/VBoxContainer" unique_id=1237236187]
+layout_mode = 2
+text = "Register"
+
+[node name="PlayButton" type="Button" parent="CanvasLayer/OnlinePanel/VBoxContainer" unique_id=775183628]
+layout_mode = 2
+text = "Play game"
+
+[node name="LeaderboardsButton" type="Button" parent="CanvasLayer/OnlinePanel/VBoxContainer" unique_id=1499454574]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Leaderboards"
+
+[node name="FeedbackButton" type="Button" parent="CanvasLayer/OnlinePanel/VBoxContainer" unique_id=169901066]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Feedback"
+
+[node name="TabCenter" type="CenterContainer" parent="CanvasLayer/OnlinePanel" unique_id=2135344001]
+layout_mode = 2
+
+[node name="OnlineTabs" type="TabContainer" parent="CanvasLayer/OnlinePanel/TabCenter" unique_id=184021014]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(440, 320)
+layout_mode = 2
+current_tab = 0
+
+[node name="Leaderboards" type="VBoxContainer" parent="CanvasLayer/OnlinePanel/TabCenter/OnlineTabs" unique_id=1959832303]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+metadata/_tab_index = 0
+
+[node name="TimeBoard" type="RichTextLabel" parent="CanvasLayer/OnlinePanel/TabCenter/OnlineTabs/Leaderboards" unique_id=749934539]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 65)
+layout_mode = 2
+
+[node name="CoinBoard" type="RichTextLabel" parent="CanvasLayer/OnlinePanel/TabCenter/OnlineTabs/Leaderboards" unique_id=728729763]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 65)
+layout_mode = 2
+
+[node name="RefreshLeaderboardsButton" type="Button" parent="CanvasLayer/OnlinePanel/TabCenter/OnlineTabs/Leaderboards" unique_id=1773032458]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Refresh leaderboards"
+
+[node name="LeaderboardBackButton" type="Button" parent="CanvasLayer/OnlinePanel/TabCenter/OnlineTabs/Leaderboards" unique_id=1136247483]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Back"
+
+[node name="FeedbackTab" type="VBoxContainer" parent="CanvasLayer/OnlinePanel/TabCenter/OnlineTabs" unique_id=2123253477]
+visible = false
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+metadata/_tab_index = 1
+
+[node name="Feedback" type="TextEdit" parent="CanvasLayer/OnlinePanel/TabCenter/OnlineTabs/FeedbackTab" unique_id=718051999]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 65)
+layout_mode = 2
+placeholder_text = "Feedback"
+
+[node name="SendFeedbackButton" type="Button" parent="CanvasLayer/OnlinePanel/TabCenter/OnlineTabs/FeedbackTab" unique_id=834638884]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Send feedback"
+
+[node name="FeedbackBackButton" type="Button" parent="CanvasLayer/OnlinePanel/TabCenter/OnlineTabs/FeedbackTab" unique_id=1350202114]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Back"
+
+[node name="ChatPanel" type="PanelContainer" parent="CanvasLayer" unique_id=1558959629]
+unique_name_in_owner = true
+visible = false
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -135.0
+offset_right = 85.0
+grow_vertical = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/ChatPanel" unique_id=1456596181]
+layout_mode = 2
+
+[node name="ChatLog" type="RichTextLabel" parent="CanvasLayer/ChatPanel/VBoxContainer" unique_id=1507477748]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(300, 100)
+layout_mode = 2
+scroll_following = true
+
+[node name="ChatInput" type="LineEdit" parent="CanvasLayer/ChatPanel/VBoxContainer" unique_id=1384676779]
+unique_name_in_owner = true
+layout_mode = 2
+placeholder_text = "Message"
+max_length = 200
+
+[node name="SendChatButton" type="Button" parent="CanvasLayer/ChatPanel/VBoxContainer" unique_id=23693085]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Send chat"
+
+[node name="SubViewport" type="SubViewport" parent="." unique_id=707856044]
+size = Vector2i(165, 294)
+render_target_update_mode = 4
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="SubViewport" unique_id=7588804]
+custom_minimum_size = Vector2(165, 294)
+custom_maximum_size = Vector2(165, 294)
+offset_right = 40.0
+offset_bottom = 40.0
+stream = ExtResource("15_vivmo")
+expand = true
+loop = true
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=2068906122]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -2.9864445, -48.024998, 25.124624)
+material_override = SubResource("StandardMaterial3D_5so0o")
+mesh = SubResource("QuadMesh_5so0o")
+
+[connection signal="body_entered" from="Finish" to="." method="_on_area_3d_body_entered"]

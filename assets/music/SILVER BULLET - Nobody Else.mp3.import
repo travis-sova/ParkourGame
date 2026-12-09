@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b1x6e2u6vl6q8"
+path="res://.godot/imported/SILVER BULLET - Nobody Else.mp3-4b97b117fa17e7f6d89b9117cdb1a649.mp3str"
+
+[deps]
+
+source_file="res://assets/music/SILVER BULLET - Nobody Else.mp3"
+dest_files=["res://.godot/imported/SILVER BULLET - Nobody Else.mp3-4b97b117fa17e7f6d89b9117cdb1a649.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

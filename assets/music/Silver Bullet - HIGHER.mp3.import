@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ccydbcf5dinic"
+path="res://.godot/imported/Silver Bullet - HIGHER.mp3-43b92642a79e0a2a7b9e4f6d2009904b.mp3str"
+
+[deps]
+
+source_file="res://assets/music/Silver Bullet - HIGHER.mp3"
+dest_files=["res://.godot/imported/Silver Bullet - HIGHER.mp3-43b92642a79e0a2a7b9e4f6d2009904b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

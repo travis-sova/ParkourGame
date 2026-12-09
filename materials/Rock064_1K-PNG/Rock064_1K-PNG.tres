@@ -1,0 +1,22 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://b8gl6pc0jkpsn"]
+
+[ext_resource type="Texture2D" uid="uid://bn4vhxuqbh7lg" path="res://materials/Rock064_1K-PNG/Rock064_1K-PNG_AmbientOcclusion.png" id="AmbientOcclusion"]
+[ext_resource type="Texture2D" uid="uid://bku8ftps21jw4" path="res://materials/Rock064_1K-PNG/Rock064_1K-PNG_Color.png" id="Color"]
+[ext_resource type="Texture2D" uid="uid://c05svt31ppckr" path="res://materials/Rock064_1K-PNG/Rock064_1K-PNG_Displacement.png" id="Displacement"]
+[ext_resource type="Texture2D" uid="uid://dgj4eky68pjf" path="res://materials/Rock064_1K-PNG/Rock064_1K-PNG_NormalGL.png" id="NormalGL"]
+[ext_resource type="Texture2D" uid="uid://17orcxow48jf" path="res://materials/Rock064_1K-PNG/Rock064_1K-PNG_Roughness.png" id="Roughness"]
+
+[resource]
+albedo_texture = ExtResource("Color")
+roughness_texture = ExtResource("Roughness")
+roughness_texture_channel = 4
+normal_enabled = true
+normal_texture = ExtResource("NormalGL")
+ao_enabled = true
+ao_texture = ExtResource("AmbientOcclusion")
+ao_texture_channel = 4
+heightmap_scale = 1.0
+heightmap_texture = ExtResource("Displacement")
+uv1_scale = Vector3(0.5, 0.5, 0.5)
+uv1_triplanar = true
+texture_filter = 5

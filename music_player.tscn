@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://b7n1q426qlspd"]
+
+[ext_resource type="Script" uid="uid://c7hqvjtg2wdku" path="res://music_player.gd" id="1_fvyft"]
+[ext_resource type="AudioStream" uid="uid://b32n0b8j2sjbv" path="res://assets/music/SELECTA - Let It Go.mp3" id="2_nqnhx"]
+[ext_resource type="AudioStream" uid="uid://b1x6e2u6vl6q8" path="res://assets/music/SILVER BULLET - Nobody Else.mp3" id="3_vnyht"]
+[ext_resource type="AudioStream" uid="uid://ccydbcf5dinic" path="res://assets/music/Silver Bullet - HIGHER.mp3" id="4_o5jr7"]
+[ext_resource type="AudioStream" uid="uid://dkjkji5nnqau2" path="res://assets/music/ALEXYS & Strn. - So Sweet.mp3" id="5_4hl0s"]
+[ext_resource type="AudioStream" uid="uid://b7byne28olvq3" path="res://assets/music/Silver Bullet & Jess Cullity - Watching You.mp3" id="6_tsj6b"]
+[ext_resource type="AudioStream" uid="uid://cflp8jkx8o35l" path="res://assets/music/REKZ! & freddz808 - scream out loud.mp3" id="7_1i1ll"]
+[ext_resource type="AudioStream" uid="uid://b3udd1212eenw" path="res://assets/music/EFN.mp3" id="8_vnyht"]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" unique_id=629411259]
+script = ExtResource("1_fvyft")
+tracks = Array[AudioStream]([ExtResource("2_nqnhx"), ExtResource("3_vnyht"), ExtResource("4_o5jr7"), ExtResource("5_4hl0s"), ExtResource("6_tsj6b"), ExtResource("7_1i1ll")])
+secret_track = ExtResource("8_vnyht")
